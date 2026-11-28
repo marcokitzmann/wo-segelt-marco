@@ -1,17 +1,17 @@
 {
-  "lat": 42.5439,
-  "lon": -8.9597,
+  "lat": 42.5436,
+  "lon": -8.9593,
   "timezone": "Europe/Madrid",
-  "temp": 15.14,
-  "feels_like": 15.14,
+  "temp": 15.18,
+  "feels_like": 15.21,
   "clouds": 100,
-  "visibility": 3174,
-  "wind_speed": 3.12,
-  "wind_gust": 5.58,
-  "wind_deg": 207,
+  "visibility": 4303,
+  "wind_speed": 3.2,
+  "wind_gust": 5.64,
+  "wind_deg": 223,
   "wind_dir": "SW",
   "rain_1h": null,
   "description": "Bedeckt",
   "icon": "04n",
-  "last_updated": "2026-11-28T18:11:38.792146+00:00"
+  "last_updated": "2026-11-28T19:16:38.863757+00:00"
 }
