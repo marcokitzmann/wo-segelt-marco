@@ -2,8 +2,8 @@
   "lat": 42.5428,
   "lon": -8.9596,
   "timezone": "Europe/Madrid",
-  "temp": 11.84,
-  "feels_like": 11.59,
+  "temp": 11.83,
+  "feels_like": 11.58,
   "clouds": 49,
   "visibility": 1037,
   "wind_speed": 2.41,
@@ -13,5 +13,5 @@
   "rain_1h": null,
   "description": "Mäßig bewölkt",
   "icon": "03n",
-  "last_updated": "2026-11-29T06:00:07.088988+00:00"
+  "last_updated": "2026-11-29T06:11:39.098585+00:00"
 }
