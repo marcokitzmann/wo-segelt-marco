@@ -3,15 +3,15 @@
   "lon": -8.9596,
   "timezone": "Europe/Madrid",
   "temp": 15.68,
-  "feels_like": 14.87,
-  "clouds": 51,
+  "feels_like": 14.84,
+  "clouds": 46,
   "visibility": 10000,
-  "wind_speed": 2.29,
-  "wind_gust": 4.93,
-  "wind_deg": 17,
+  "wind_speed": 2.77,
+  "wind_gust": 5.35,
+  "wind_deg": 4,
   "wind_dir": "N",
   "rain_1h": null,
-  "description": "Überwiegend bewölkt",
-  "icon": "04d",
-  "last_updated": "2026-11-29T14:11:41.364107+00:00"
+  "description": "Mäßig bewölkt",
+  "icon": "03d",
+  "last_updated": "2026-11-29T15:11:38.711941+00:00"
 }
