@@ -1,14 +1,14 @@
 {
   "vessel": "Roald Amundsen",
   "mmsi": "211215170",
-  "latitude": 41.21888,
-  "longitude": -9.0623,
-  "speed": 2.4,
-  "course": 319.8,
+  "latitude": 41.21827,
+  "longitude": -9.08787,
+  "speed": 2.3,
+  "course": 258.1,
   "status": "Unter Segeln",
   "departure_port": "ES VGO",
   "atd": "28.11.2026, 04:00",
   "destination_port": "PT LIS",
   "eta": "07.12.2026, 14:00",
-  "last_updated": "2026-12-01T21:40:48+00:00"
+  "last_updated": "2026-12-01T22:14:58+00:00"
 }
