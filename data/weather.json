@@ -1,17 +1,17 @@
 {
-  "lat": 41.2183,
-  "lon": -9.0879,
+  "lat": 41.0097,
+  "lon": -9.1059,
   "timezone": "Etc/GMT+1",
-  "temp": 14.9,
-  "feels_like": 14.3,
-  "clouds": 100,
-  "visibility": 6578,
-  "wind_speed": 5.44,
-  "wind_gust": 7.33,
-  "wind_deg": 168,
+  "temp": 15.95,
+  "feels_like": 15.45,
+  "clouds": 56,
+  "visibility": 10000,
+  "wind_speed": 4.83,
+  "wind_gust": 6.55,
+  "wind_deg": 171,
   "wind_dir": "S",
   "rain_1h": null,
-  "description": "Bedeckt",
+  "description": "Überwiegend bewölkt",
   "icon": "04d",
-  "last_updated": "2026-12-02T14:11:37.804019+00:00"
+  "last_updated": "2026-12-02T15:22:32.995186+00:00"
 }
