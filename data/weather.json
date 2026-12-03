@@ -2,16 +2,16 @@
   "lat": 41.0147,
   "lon": -9.0573,
   "timezone": "Etc/GMT+1",
-  "temp": 9.71,
-  "feels_like": 9.2,
-  "clouds": 0,
+  "temp": 14.6,
+  "feels_like": 13.87,
+  "clouds": 5,
   "visibility": 10000,
-  "wind_speed": 1.62,
-  "wind_gust": 2.75,
-  "wind_deg": 84,
+  "wind_speed": 2.31,
+  "wind_gust": 3.53,
+  "wind_deg": 88,
   "wind_dir": "O",
   "rain_1h": null,
   "description": "Klarer Himmel",
   "icon": "01n",
-  "last_updated": "2026-12-03T20:11:38.508307+00:00"
+  "last_updated": "2026-12-03T21:11:38.674220+00:00"
 }
