@@ -2,16 +2,16 @@
   "lat": 41.0147,
   "lon": -9.0573,
   "timezone": "Etc/GMT+1",
-  "temp": 13.61,
-  "feels_like": 13.12,
-  "clouds": 88,
+  "temp": 13.5,
+  "feels_like": 12.97,
+  "clouds": 99,
   "visibility": 10000,
-  "wind_speed": 4.7,
-  "wind_gust": 6.62,
-  "wind_deg": 143,
+  "wind_speed": 4.66,
+  "wind_gust": 6.59,
+  "wind_deg": 141,
   "wind_dir": "SO",
   "rain_1h": null,
   "description": "Bedeckt",
   "icon": "04n",
-  "last_updated": "2026-12-03T04:11:39.310384+00:00"
+  "last_updated": "2026-12-03T05:11:37.560803+00:00"
 }
