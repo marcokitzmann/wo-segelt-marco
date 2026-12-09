@@ -2,16 +2,16 @@
   "lat": 38.5718,
   "lon": -9.5133,
   "timezone": "Europe/Lisbon",
-  "temp": 11.75,
-  "feels_like": 10.83,
+  "temp": 11.2,
+  "feels_like": 10.23,
   "clouds": 0,
   "visibility": 10000,
-  "wind_speed": 3.85,
-  "wind_gust": 5.48,
+  "wind_speed": 4.02,
+  "wind_gust": 5.7,
   "wind_deg": 18,
   "wind_dir": "N",
   "rain_1h": null,
   "description": "Klarer Himmel",
   "icon": "01n",
-  "last_updated": "2026-12-09T04:00:07.249283+00:00"
+  "last_updated": "2026-12-09T05:00:06.815568+00:00"
 }
