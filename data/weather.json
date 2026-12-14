@@ -2,16 +2,16 @@
   "lat": 38.5194,
   "lon": -9.4773,
   "timezone": "Europe/Lisbon",
-  "temp": 11.76,
-  "feels_like": 11.37,
-  "clouds": 35,
+  "temp": 13.33,
+  "feels_like": 13.02,
+  "clouds": 39,
   "visibility": null,
-  "wind_speed": 4.77,
-  "wind_gust": 7.03,
-  "wind_deg": 91,
+  "wind_speed": 4.67,
+  "wind_gust": 6.85,
+  "wind_deg": 92,
   "wind_dir": "O",
   "rain_1h": null,
   "description": "Mäßig bewölkt",
   "icon": "03d",
-  "last_updated": "2026-12-14T10:00:06.551419+00:00"
+  "last_updated": "2026-12-14T11:00:06.069191+00:00"
 }
