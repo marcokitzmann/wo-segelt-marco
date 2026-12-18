@@ -6,12 +6,12 @@
   "feels_like": 17.31,
   "clouds": 100,
   "visibility": 10000,
-  "wind_speed": 5.92,
-  "wind_gust": 7.38,
-  "wind_deg": 291,
+  "wind_speed": 5.7,
+  "wind_gust": 7.04,
+  "wind_deg": 285,
   "wind_dir": "W",
   "rain_1h": null,
   "description": "Bedeckt",
   "icon": "04d",
-  "last_updated": "2026-12-18T13:00:06.858062+00:00"
+  "last_updated": "2026-12-18T14:00:07.513831+00:00"
 }
