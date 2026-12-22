@@ -2,7 +2,7 @@
   "vessel": "Roald Amundsen",
   "mmsi": "211215170",
   "latitude": 28.46235,
-  "longitude": -16.24429,
+  "longitude": -16.2443,
   "speed": 0,
   "course": 293.1,
   "status": "Festgemacht",
@@ -10,5 +10,5 @@
   "atd": "20.12.2026, 07:53",
   "destination_port": "ESSCT",
   "eta": "21.12.2026, 12:00",
-  "last_updated": "2026-12-22T15:20:52+00:00"
+  "last_updated": "2026-12-22T16:16:11+00:00"
 }
