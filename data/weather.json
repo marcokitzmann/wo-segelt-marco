@@ -1,17 +1,17 @@
 {
-  "lat": 28.4623,
+  "lat": 28.4624,
   "lon": -16.2443,
   "timezone": "Atlantic/Canary",
   "temp": 18.42,
-  "feels_like": 18.38,
-  "clouds": 40,
+  "feels_like": 18.3,
+  "clouds": 99,
   "visibility": 10000,
-  "wind_speed": 4.12,
-  "wind_gust": null,
-  "wind_deg": 320,
-  "wind_dir": "NW",
+  "wind_speed": 0.45,
+  "wind_gust": 1.79,
+  "wind_deg": 23,
+  "wind_dir": "NO",
   "rain_1h": null,
-  "description": "Mäßig bewölkt",
-  "icon": "03n",
-  "last_updated": "2026-12-21T23:23:58.614714+00:00"
+  "description": "Bedeckt",
+  "icon": "04n",
+  "last_updated": "2026-12-22T00:35:55.584197+00:00"
 }
