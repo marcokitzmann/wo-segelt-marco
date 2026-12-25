@@ -2,16 +2,16 @@
   "lat": 28.4623,
   "lon": -16.2443,
   "timezone": "Atlantic/Canary",
-  "temp": 21.08,
-  "feels_like": 20.44,
+  "temp": 20.13,
+  "feels_like": 19.9,
   "clouds": 40,
-  "visibility": 4700,
-  "wind_speed": 8.23,
-  "wind_gust": 14.4,
+  "visibility": 4600,
+  "wind_speed": 8.75,
+  "wind_gust": null,
   "wind_deg": 140,
   "wind_dir": "SO",
   "rain_1h": null,
   "description": "Dunst",
   "icon": "50n",
-  "last_updated": "2026-12-25T05:00:07.028820+00:00"
+  "last_updated": "2026-12-25T06:00:07.130850+00:00"
 }
