@@ -2,8 +2,8 @@
   "lat": 28.4623,
   "lon": -16.2443,
   "timezone": "Atlantic/Canary",
-  "temp": 16.42,
-  "feels_like": 16.28,
+  "temp": 16.57,
+  "feels_like": 16.45,
   "clouds": 0,
   "visibility": 10000,
   "wind_speed": 2.57,
@@ -13,5 +13,5 @@
   "rain_1h": null,
   "description": "Klarer Himmel",
   "icon": "01n",
-  "last_updated": "2026-12-28T06:00:07.108698+00:00"
+  "last_updated": "2026-12-28T07:00:06.474124+00:00"
 }
