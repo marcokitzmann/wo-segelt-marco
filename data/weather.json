@@ -2,16 +2,16 @@
   "lat": 28.4623,
   "lon": -16.2443,
   "timezone": "Atlantic/Canary",
-  "temp": 21.17,
-  "feels_like": 21.12,
+  "temp": 20.26,
+  "feels_like": 20.14,
   "clouds": 75,
   "visibility": 10000,
-  "wind_speed": 2.57,
-  "wind_gust": null,
-  "wind_deg": 0,
+  "wind_speed": 3.58,
+  "wind_gust": 5.36,
+  "wind_deg": 347,
   "wind_dir": "N",
   "rain_1h": null,
   "description": "Überwiegend bewölkt",
   "icon": "04d",
-  "last_updated": "2026-12-29T15:00:06.740187+00:00"
+  "last_updated": "2026-12-29T16:00:06.321509+00:00"
 }
