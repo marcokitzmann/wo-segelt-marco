@@ -2,16 +2,16 @@
   "lat": 28.4623,
   "lon": -16.2443,
   "timezone": "Atlantic/Canary",
-  "temp": 16.77,
-  "feels_like": 16.77,
+  "temp": 16.9,
+  "feels_like": 16.87,
   "clouds": 40,
-  "visibility": 4000,
-  "wind_speed": 3.09,
+  "visibility": 10000,
+  "wind_speed": 1.54,
   "wind_gust": null,
   "wind_deg": 350,
   "wind_dir": "N",
-  "rain_1h": 0.25,
+  "rain_1h": 0.29,
   "description": "Leichter Regen",
   "icon": "10n",
-  "last_updated": "2027-01-01T06:10:39.189336+00:00"
+  "last_updated": "2027-01-01T07:10:38.249756+00:00"
 }
